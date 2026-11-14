@@ -10,7 +10,7 @@ const courses = [
             'Python'
         ],
         completed: true
-    }
+    },
     {
         subject: 'WDD',
         number: 130,
@@ -76,4 +76,48 @@ const courses = [
         ],
         completed: false
     }
-]
+];
+
+const courseCards = document.querySelector('#course-cards');
+const totalCredits = document.querySelector('#total-credits');
+const filterButtons = document.querySelectorAll('.filters button');
+
+function displayCourses(filter = 'all') {
+    const filtered = courses.filter(course => {
+        if (filter === 'all') return true;
+        return course.subject.toLowerCase() === filter;
+    });
+
+    courseCards.innerHTML = '';
+
+    filtered.forEach(course => {
+        const li = document.createElement('li');
+        li.classList.add('course-card');
+        if (course.completed) {
+            li.classList.add('completed');
+        }
+        li.textContent = `${course.subject} ${course.number}`;
+        // Optional: add title as title attribute for hover
+        li.title = course.title;
+        courseCards.appendChild(li);
+    });
+
+    const credits = filtered.reduce((sum, course) => sum + course.credits, 0);
+    totalCredits.textContent = credits;
+}
+
+// Initial display
+displayCourses('all');
+
+// Filter button events
+filterButtons.forEach(button => {
+    button.addEventListener('click', () => {
+        const filter = button.dataset.filter;
+        
+        // Update aria-pressed
+        filterButtons.forEach(btn => btn.setAttribute('aria-pressed', 'false'));
+        button.setAttribute('aria-pressed', 'true');
+
+        displayCourses(filter);
+    });
+});

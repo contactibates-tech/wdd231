@@ -1,0 +1,74 @@
+[
+  {
+    "name": "Southern Utah University",
+    "address": "351 W University Blvd, Cedar City, UT 84720",
+    "phone": "(435) 586-7700",
+    "website": "https://www.suu.edu",
+    "image": "suu.svg",
+    "membership": 3,
+    "category": "Education"
+  },
+  {
+    "name": "Cedar City Hospital",
+    "address": "1303 N Main St, Cedar City, UT 84721",
+    "phone": "(435) 868-5000",
+    "website": "https://intermountainhealthcare.org",
+    "image": "hospital.svg",
+    "membership": 3,
+    "category": "Healthcare"
+  },
+  {
+    "name": "State Bank of Southern Utah",
+    "address": "55 N Main St, Cedar City, UT 84720",
+    "phone": "(435) 586-7681",
+    "website": "https://www.statebankofsouthernutah.com",
+    "image": "bank.svg",
+    "membership": 2,
+    "category": "Finance"
+  },
+  {
+    "name": "The Pizza Factory",
+    "address": "124 N Main St, Cedar City, UT 84720",
+    "phone": "(435) 586-3900",
+    "website": "https://www.pizzafactory.com",
+    "image": "pizza.svg",
+    "membership": 1,
+    "category": "Restaurant"
+  },
+  {
+    "name": "Best Western Plus Abbey Inn",
+    "address": "940 S Main St, Cedar City, UT 84720",
+    "phone": "(435) 586-9966",
+    "website": "https://www.bestwestern.com",
+    "image": "hotel.svg",
+    "membership": 2,
+    "category": "Lodging"
+  },
+  {
+    "name": "Iron County Tourism",
+    "address": "581 N Main St, Cedar City, UT 84721",
+    "phone": "(435) 586-5124",
+    "website": "https://www.visitcedarcity.com",
+    "image": "tourism.svg",
+    "membership": 3,
+    "category": "Tourism"
+  },
+  {
+    "name": "Cedar Breaks National Monument",
+    "address": "2390 W Hwy 56, Cedar City, UT 84720",
+    "phone": "(435) 586-9451",
+    "website": "https://www.nps.gov/cebr",
+    "image": "breaks.svg",
+    "membership": 1,
+    "category": "Recreation"
+  },
+  {
+    "name": "America First Credit Union",
+    "address": "150 N Main St, Cedar City, UT 84720",
+    "phone": "(435) 586-8800",
+    "website": "https://www.americafirst.com",
+    "image": "credit.svg",
+    "membership": 2,
+    "category": "Finance"
+  }
+]
