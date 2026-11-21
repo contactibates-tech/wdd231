@@ -14,6 +14,22 @@
 
   .members.grid { grid-template-columns: repeat(2, 1fr); }
 
+  /* Home page layout changes */
+  .hero { margin: -2rem -2rem 2rem; max-height: 480px; }
+  .hero img { height: 480px; }
+  .hero-content h1 { font-size: 3rem; }
+
+  main {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    padding: 2rem;
+  }
+  .hero { grid-column: 1 / -1; }
+  .events { grid-column: 1 / -1; }
+  .weather { grid-column: 1; }
+  .spotlights { grid-column: 2; }
+
   footer {
     display: grid;
     grid-template-columns: 1fr 1fr;

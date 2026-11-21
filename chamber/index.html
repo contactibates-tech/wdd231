@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home | Cedar City Chamber of Commerce</title>
+  <meta name="description" content="Welcome to the Cedar City Area Chamber of Commerce. Connect with local businesses, events, and resources in Cedar City, Utah.">
+  <meta name="author" content="Isaac Bates">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Cedar City Chamber of Commerce">
+  <meta property="og:description" content="Supporting local businesses and community growth in Cedar City, Utah.">
+  <meta property="og:image" content="https://contactibates-tech.github.io/wdd231/chamber/images/hero.svg">
+  <meta property="og:url" content="https://contactibates-tech.github.io/wdd231/chamber/index.html">
+  <meta property="og:type" content="website">
+
+  <link rel="icon" href="images/chamber-logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css">
+  <link rel="stylesheet" href="styles/small.css">
+  <link rel="stylesheet" href="styles/larger.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+  <script src="scripts/home.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <img src="images/chamber-logo.svg" alt="Cedar City Chamber of Commerce" width="48" height="48">
+      <div>
+        <span class="brand-name">Cedar City</span>
+        <span class="brand-sub">Chamber of Commerce</span>
+      </div>
+    </div>
+    <button id="menu-button" class="menu-button" type="button"
+            aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-nav">&#9776;</button>
+    <nav id="primary-nav" aria-label="Primary">
+      <ul>
+        <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+        <li><a href="directory.html">Directory</a></li>
+        <li><a href="discover.html">Discover</a></li>
+        <li><a href="join.html">Join</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <img src="images/hero.svg" alt="Cedar City, Utah landscape with red rocks and mountains" width="1200" height="500">
+      <div class="hero-content">
+        <h1>Welcome to Cedar City</h1>
+        <p>Connecting businesses, supporting growth, and strengthening our community.</p>
+        <a href="join.html" class="cta-button">Join the Chamber</a>
+      </div>
+    </section>
+
+    <!-- Events -->
+    <section class="events">
+      <h2>Upcoming Events</h2>
+      <div class="event-list">
+        <article class="event">
+          <h3>Monthly Business Luncheon</h3>
+          <p><time datetime="2026-12-10">December 10, 2026</time> • 12:00 PM</p>
+          <p>Network with local business leaders at the Cedar City Community Center.</p>
+        </article>
+        <article class="event">
+          <h3>Iron County Economic Review</h3>
+          <p><time datetime="2027-01-15">January 15, 2027</time> • 7:30 AM</p>
+          <p>Annual breakfast briefing on local economic trends and opportunities.</p>
+        </article>
+        <article class="event">
+          <h3>Best of Cedar City Awards</h3>
+          <p><time datetime="2027-02-20">February 20, 2027</time> • 6:00 PM</p>
+          <p>Celebrate outstanding local businesses and community leaders.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Weather -->
+    <section class="weather" id="weather">
+      <h2>Current Weather in Cedar City</h2>
+      <div id="weather-content">
+        <p>Loading weather...</p>
+      </div>
+    </section>
+
+    <!-- Spotlights -->
+    <section class="spotlights">
+      <h2>Member Spotlights</h2>
+      <div id="spotlight-container" class="spotlight-grid"></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-contact">
+      <h2>Contact Us</h2>
+      <p>Cedar City Area Chamber of Commerce<br>
+      510 W 800 S<br>
+      Cedar City, UT 84720<br>
+      <a href="tel:4355864484">(435) 586-4484</a><br>
+      <a href="mailto:office@cedarcitychamber.org">office@cedarcitychamber.org</a></p>
+    </div>
+    <div class="footer-dev">
+      <p>&copy; <span id="currentyear"></span> Cedar City Chamber of Commerce</p>
+      <p>Isaac Bates | WDD 231</p>
+      <p>Last Modified: <span id="lastModified"></span></p>
+    </div>
+  </footer>
+</body>
+</html>

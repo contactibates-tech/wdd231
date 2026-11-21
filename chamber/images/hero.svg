@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" width="1200" height="500">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#87CEEB"/>
+      <stop offset="100%" stop-color="#E0F0FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="500" fill="url(#sky)"/>
+  <!-- Mountains -->
+  <polygon points="0,350 200,180 400,320 600,120 800,280 1000,160 1200,300 1200,500 0,500" fill="#8B5A2B"/>
+  <polygon points="0,400 150,250 350,380 550,200 750,340 950,220 1200,360 1200,500 0,500" fill="#C45C26"/>
+  <!-- Sun -->
+  <circle cx="1000" cy="120" r="50" fill="#FFD700"/>
+  <!-- Text overlay area hint -->
+  <text x="600" y="480" text-anchor="middle" font-size="24" fill="#2E5A3C" font-family="sans-serif">Cedar City, Utah</text>
+</svg>
