@@ -1,5 +1,6 @@
 @media (min-width: 700px) {
   .menu-button { display: none; }
+
   nav, nav.open { display: block; width: auto; }
   nav ul { display: flex; gap: 0.25rem; }
   nav a {
@@ -14,7 +15,6 @@
 
   .members.grid { grid-template-columns: repeat(2, 1fr); }
 
-  /* Home page layout changes */
   .hero { margin: -2rem -2rem 2rem; max-height: 480px; }
   .hero img { height: 480px; }
   .hero-content h1 { font-size: 3rem; }
@@ -30,7 +30,6 @@
   .weather { grid-column: 1; }
   .spotlights { grid-column: 2; }
 
-  /* Join page: cards to the right of form */
   .join-layout {
     flex-direction: row;
     align-items: flex-start;
@@ -38,8 +37,6 @@
   }
   .join-layout form { flex: 1.4; }
   .join-layout .membership-cards { flex: 1; }
-
-  footer {
 
   footer {
     display: grid;
@@ -54,5 +51,4 @@
 
 @media (min-width: 1000px) {
   .members.grid { grid-template-columns: repeat(3, 1fr); }
-  main { padding: 2rem; }
 }
