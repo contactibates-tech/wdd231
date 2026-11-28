@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Thank You | Cedar City Chamber of Commerce</title>
+  <meta name="description" content="Thank you for applying to join the Cedar City Area Chamber of Commerce.">
+  <meta name="author" content="Isaac Bates">
+
+  <link rel="icon" href="images/chamber-logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css">
+  <link rel="stylesheet" href="styles/small.css">
+  <link rel="stylesheet" href="styles/larger.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+  <script src="scripts/thankyou.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <img src="images/chamber-logo.svg" alt="Cedar City Chamber of Commerce" width="48" height="48">
+      <div>
+        <span class="brand-name">Cedar City</span>
+        <span class="brand-sub">Chamber of Commerce</span>
+      </div>
+    </div>
+    <button id="menu-button" class="menu-button" type="button"
+            aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-nav">&#9776;</button>
+    <nav id="primary-nav" aria-label="Primary">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="directory.html">Directory</a></li>
+        <li><a href="discover.html">Discover</a></li>
+        <li><a href="join.html">Join</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Thank You!</h1>
+    <p>We have received your membership application. A member of our team will be in touch soon.</p>
+
+    <section class="application-summary">
+      <h2>Application Details</h2>
+      <div id="form-data"></div>
+    </section>
+
+    <p><a href="index.html">Return to Home</a> | <a href="directory.html">View Directory</a></p>
+  </main>
+
+  <footer>
+    <div class="footer-contact">
+      <h2>Contact Us</h2>
+      <p>Cedar City Area Chamber of Commerce<br>
+      510 W 800 S<br>
+      Cedar City, UT 84720<br>
+      <a href="tel:4355864484">(435) 586-4484</a><br>
+      <a href="mailto:office@cedarcitychamber.org">office@cedarcitychamber.org</a></p>
+    </div>
+    <div class="footer-dev">
+      <p>&copy; <span id="currentyear"></span> Cedar City Chamber of Commerce</p>
+      <p>Isaac Bates | WDD 231</p>
+      <p>Last Modified: <span id="lastModified"></span></p>
+    </div>
+  </footer>
+</body>
+</html>

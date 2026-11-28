@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Join the Chamber | Cedar City Chamber of Commerce</title>
+  <meta name="description" content="Apply to become a member of the Cedar City Area Chamber of Commerce. Choose your membership level and join our community of local businesses.">
+  <meta name="author" content="Isaac Bates">
+
+  <meta property="og:title" content="Join | Cedar City Chamber of Commerce">
+  <meta property="og:description" content="Become a member and support local business growth in Cedar City, Utah.">
+  <meta property="og:image" content="https://contactibates-tech.github.io/wdd231/chamber/images/chamber-logo.svg">
+  <meta property="og:url" content="https://contactibates-tech.github.io/wdd231/chamber/join.html">
+  <meta property="og:type" content="website">
+
+  <link rel="icon" href="images/chamber-logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css">
+  <link rel="stylesheet" href="styles/small.css">
+  <link rel="stylesheet" href="styles/larger.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+  <script src="scripts/join.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <img src="images/chamber-logo.svg" alt="Cedar City Chamber of Commerce" width="48" height="48">
+      <div>
+        <span class="brand-name">Cedar City</span>
+        <span class="brand-sub">Chamber of Commerce</span>
+      </div>
+    </div>
+    <button id="menu-button" class="menu-button" type="button"
+            aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-nav">&#9776;</button>
+    <nav id="primary-nav" aria-label="Primary">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="directory.html">Directory</a></li>
+        <li><a href="discover.html">Discover</a></li>
+        <li><a href="join.html" class="active" aria-current="page">Join</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Join the Chamber</h1>
+    <p>Become a member of the Cedar City Area Chamber of Commerce and connect with local businesses, events, and resources that help your organization grow.</p>
+
+    <div class="join-layout">
+      <!-- Form -->
+      <form id="join-form" action="thankyou.html" method="get">
+        <label for="firstName">First Name
+          <input type="text" id="firstName" name="firstName" required autocomplete="given-name" title="Enter your first name">
+        </label>
+
+        <label for="lastName">Last Name
+          <input type="text" id="lastName" name="lastName" required autocomplete="family-name" title="Enter your last name">
+        </label>
+
+        <label for="orgTitle">Organizational Title
+          <input type="text" id="orgTitle" name="orgTitle" autocomplete="organization-title"
+                 pattern="[A-Za-z\s\-]{7,}" title="At least 7 letters, spaces, or hyphens">
+        </label>
+
+        <label for="email">Email Address
+          <input type="email" id="email" name="email" required autocomplete="email"
+                 placeholder="name@example.com" title="Enter a valid email address">
+        </label>
+
+        <label for="phone">Mobile Phone
+          <input type="tel" id="phone" name="phone" required autocomplete="tel" title="Enter your mobile phone number">
+        </label>
+
+        <label for="businessName">Business / Organization Name
+          <input type="text" id="businessName" name="businessName" required autocomplete="organization" title="Name of your business or organization">
+        </label>
+
+        <label for="membership">Membership Level
+          <select id="membership" name="membership" required title="Select a membership level">
+            <option value="">-- Choose a level --</option>
+            <option value="np">NP Membership (Non-Profit)</option>
+            <option value="bronze">Bronze Membership</option>
+            <option value="silver">Silver Membership</option>
+            <option value="gold">Gold Membership</option>
+          </select>
+        </label>
+
+        <label for="description">Business Description
+          <textarea id="description" name="description" title="Brief description of your business"></textarea>
+        </label>
+
+        <!-- Hidden timestamp set by JS -->
+        <input type="hidden" id="timestamp" name="timestamp">
+
+        <input type="submit" value="Submit Application">
+      </form>
+
+      <!-- Membership cards -->
+      <aside class="membership-cards">
+        <h2>Membership Levels</h2>
+        <div class="card" id="card-np">
+          <h3>NP Membership</h3>
+          <p>For non-profit organizations</p>
+          <a href="#" class="open-modal" data-modal="modal-np">Learn More</a>
+        </div>
+        <div class="card" id="card-bronze">
+          <h3>Bronze Membership</h3>
+          <p>Basic benefits for growing businesses</p>
+          <a href="#" class="open-modal" data-modal="modal-bronze">Learn More</a>
+        </div>
+        <div class="card" id="card-silver">
+          <h3>Silver Membership</h3>
+          <p>Enhanced visibility and networking</p>
+          <a href="#" class="open-modal" data-modal="modal-silver">Learn More</a>
+        </div>
+        <div class="card" id="card-gold">
+          <h3>Gold Membership</h3>
+          <p>Premium benefits and spotlight opportunities</p>
+          <a href="#" class="open-modal" data-modal="modal-gold">Learn More</a>
+        </div>
+      </aside>
+    </div>
+
+    <!-- Modals -->
+    <dialog id="modal-np">
+      <h3>NP Membership Benefits</h3>
+      <p>No annual fee. Ideal for non-profit organizations.</p>
+      <ul>
+        <li>Listing in the online directory</li>
+        <li>Invitation to monthly luncheons</li>
+        <li>Access to member-only resources</li>
+      </ul>
+      <button class="close-modal">Close</button>
+    </dialog>
+
+    <dialog id="modal-bronze">
+      <h3>Bronze Membership Benefits</h3>
+      <p>Affordable entry-level membership.</p>
+      <ul>
+        <li>Everything in NP</li>
+        <li>Directory listing with logo</li>
+        <li>Event discounts</li>
+        <li>Monthly newsletter</li>
+      </ul>
+      <button class="close-modal">Close</button>
+    </dialog>
+
+    <dialog id="modal-silver">
+      <h3>Silver Membership Benefits</h3>
+      <p>Greater exposure for your business.</p>
+      <ul>
+        <li>Everything in Bronze</li>
+        <li>Featured in social media posts</li>
+        <li>Priority event registration</li>
+        <li>Spotlight opportunity on home page</li>
+      </ul>
+      <button class="close-modal">Close</button>
+    </dialog>
+
+    <dialog id="modal-gold">
+      <h3>Gold Membership Benefits</h3>
+      <p>Maximum visibility and premium support.</p>
+      <ul>
+        <li>Everything in Silver</li>
+        <li>Premium spotlight placement</li>
+        <li>Ribbon cutting promotion</li>
+        <li>Annual awards eligibility</li>
+        <li>One-on-one business consultation</li>
+      </ul>
+      <button class="close-modal">Close</button>
+    </dialog>
+  </main>
+
+  <footer>
+    <div class="footer-contact">
+      <h2>Contact Us</h2>
+      <p>Cedar City Area Chamber of Commerce<br>
+      510 W 800 S<br>
+      Cedar City, UT 84720<br>
+      <a href="tel:4355864484">(435) 586-4484</a><br>
+      <a href="mailto:office@cedarcitychamber.org">office@cedarcitychamber.org</a></p>
+    </div>
+    <div class="footer-dev">
+      <p>&copy; <span id="currentyear"></span> Cedar City Chamber of Commerce</p>
+      <p>Isaac Bates | WDD 231</p>
+      <p>Last Modified: <span id="lastModified"></span></p>
+    </div>
+  </footer>
+</body>
+</html>

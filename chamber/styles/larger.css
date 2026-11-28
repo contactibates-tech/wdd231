@@ -30,6 +30,17 @@
   .weather { grid-column: 1; }
   .spotlights { grid-column: 2; }
 
+  /* Join page: cards to the right of form */
+  .join-layout {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 2rem;
+  }
+  .join-layout form { flex: 1.4; }
+  .join-layout .membership-cards { flex: 1; }
+
+  footer {
+
   footer {
     display: grid;
     grid-template-columns: 1fr 1fr;
