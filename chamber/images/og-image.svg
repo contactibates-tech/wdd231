@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#8b3e1a"/>
+  <rect x="0" y="0" width="1200" height="630" fill="#c45c26" opacity="0.15"/>
+  <!-- Simple mountain / landscape suggestion -->
+  <polygon points="0,450 300,220 600,380 900,180 1200,340 1200,630 0,630" fill="#6b2e14"/>
+  <polygon points="0,500 250,300 550,420 850,250 1200,400 1200,630 0,630" fill="#a04a22"/>
+  <!-- Logo circle -->
+  <circle cx="180" cy="180" r="90" fill="#ffffff" opacity="0.15"/>
+  <text x="180" y="195" text-anchor="middle" font-size="48" font-weight="700" fill="#ffffff" font-family="Montserrat, sans-serif">CC</text>
+  <!-- Title -->
+  <text x="600" y="280" text-anchor="middle" font-size="72" font-weight="700" fill="#ffffff" font-family="Montserrat, sans-serif">Cedar City</text>
+  <text x="600" y="360" text-anchor="middle" font-size="42" fill="#d4a017" font-family="Montserrat, sans-serif">Chamber of Commerce</text>
+  <text x="600" y="440" text-anchor="middle" font-size="28" fill="#ffffff" font-family="Open Sans, sans-serif">Supporting Local Business</text>
+</svg>
