@@ -1,0 +1,117 @@
+:root {
+  --navy: #0d2b45;
+  --blue: #1565a8;
+  --amber: #f5a623;
+  --light: #f3f6f9;
+  --text: #1b1f23;
+  --white: #ffffff;
+  --font-heading: "Montserrat", Arial, sans-serif;
+  --font-body: "Open Sans", Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  line-height: 1.6;
+  color: var(--text);
+  background-color: var(--light);
+}
+
+h1, h2, h3, nav a, th, caption, .font-heading {
+  font-family: var(--font-heading);
+  font-weight: 700;
+}
+
+h1, h2, h3 { color: var(--navy); line-height: 1.2; }
+a { color: var(--blue); }
+a:focus-visible {
+  outline: 3px solid var(--amber);
+  outline-offset: 2px;
+}
+
+code {
+  padding: 0.1rem 0.3rem;
+  background-color: var(--light);
+  border: 1px solid var(--navy);
+}
+
+/* Header, nav, footer */
+header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1.5rem;
+  padding: 0.75rem 1rem;
+  color: var(--white);
+  background-color: var(--navy);
+  border-bottom: 4px solid var(--amber);
+}
+
+.brand { display: flex; align-items: center; gap: 0.75rem; }
+.brand h1 { margin: 0; color: var(--white); font-size: 1.25rem; }
+.brand p { margin: 0; font-size: 0.9rem; }
+
+nav ul { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; margin: 0; padding: 0; list-style: none; }
+nav a { color: var(--white); text-decoration: none; padding: 0.25rem 0; }
+nav a:hover { border-bottom: 3px solid var(--amber); }
+
+footer { padding: 1rem; text-align: center; color: var(--white); background-color: var(--navy); }
+footer p { margin: 0; }
+
+/* Layout */
+main { max-width: 52rem; margin: 0 auto; padding: 1rem; }
+
+section {
+  margin-bottom: 1.5rem;
+  padding: 1rem 1.25rem;
+  background-color: var(--white);
+  border-left: 6px solid var(--blue);
+}
+
+section h2 { margin-top: 0; }
+section h3 { margin-bottom: 0.25rem; }
+
+/* Tables */
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; }
+caption { margin-bottom: 0.5rem; text-align: left; color: var(--navy); }
+th, td { padding: 0.6rem; text-align: left; border: 2px solid var(--navy); }
+th { color: var(--white); background-color: var(--navy); }
+
+.swatch { display: block; width: 3.5rem; height: 2rem; border: 2px solid var(--navy); }
+.swatch-navy { background-color: var(--navy); }
+.swatch-blue { background-color: var(--blue); }
+.swatch-amber { background-color: var(--amber); }
+.swatch-light { background-color: var(--light); }
+.swatch-text { background-color: var(--text); }
+
+/* Typography samples */
+.font-body { font-family: var(--font-body); font-weight: 400; }
+.sample { padding: 1rem; background-color: var(--light); border-left: 6px solid var(--amber); }
+.sample p { margin: 0; }
+.sample-heading { margin-bottom: 0.25rem; font-size: 1.4rem; color: var(--navy); }
+
+/* Wireframes */
+.wireframes { display: grid; gap: 1rem; margin: 0 0 1rem; }
+figure { margin: 0; }
+figcaption { margin-top: 0.5rem; font-family: var(--font-heading); font-weight: 600; color: var(--navy); }
+.sketch-slot {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 14rem;
+  padding: 1rem;
+  text-align: center;
+  background-color: var(--light);
+  border: 3px dashed var(--navy);
+}
+.sketch-slot p { margin: 0; }
+
+@media (min-width: 48rem) {
+  main { padding: 1.5rem; }
+  .brand h1 { font-size: 1.6rem; }
+  .wireframes { grid-template-columns: 1fr 2fr; }
+}

@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description"
+    content="Site plan for the JM Part Standards Hub, the WDD 231 individual project: purpose, scenarios, color scheme, typography, and wireframe.">
+  <title>JM Part Standards Hub | Site Plan</title>
+  <link rel="icon" href="images/logo.jpg" type="image/jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles/siteplan.css">
+</head>
+
+<body>
+  <header>
+    <div class="brand">
+      <img src="images/logo.jpg" alt="" width="56" height="56">
+      <div>
+        <h1>JM Part Standards Hub</h1>
+        <p>Site plan | WDD 231 individual project</p>
+      </div>
+    </div>
+    <nav aria-label="Plan sections">
+      <ul>
+        <li><a href="#name">Site name</a></li>
+        <li><a href="#purpose">Purpose</a></li>
+        <li><a href="#scenarios">Scenarios</a></li>
+        <li><a href="#colors">Colors</a></li>
+        <li><a href="#typography">Typography</a></li>
+        <li><a href="#wireframe">Wireframe</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="name">
+      <h2>Site name</h2>
+      <p><strong>JM Part Standards Hub</strong></p>
+      <p>The name says what the site is: one place for the build standards and quality requirements of the parts my
+        department makes. "JM" ties it to the company, and "Hub" signals that every part is in one spot.</p>
+      <p>Optional domain availability: <code>jm-part-standards.com</code></p>
+    </section>
+
+    <section id="purpose">
+      <h2>Site purpose</h2>
+      <p>The site helps my team learn how to build parts correctly. Visitors browse a list of parts, open a quick
+        preview, and go to a full page with that part's build standards and a quality checklist they can work through
+        and save on their device.</p>
+      <ul>
+        <li><strong>Subject:</strong> the company specialty department's build standards and quality requirements.</li>
+        <li><strong>Content:</strong> a searchable, filterable list of 15 or more parts loaded from a JSON file, one
+          detail page layout that fills in for each part, and a feedback form.</li>
+        <li><strong>Reason:</strong> a clear reference helps the team build each part right the first time, which raises
+          quality and productivity.</li>
+      </ul>
+
+      <h3>Pages</h3>
+      <ul>
+        <li><strong>Home (index.html):</strong> introduction, recently viewed parts, and the part list with search,
+          category filter, and a quick view dialog.</li>
+        <li><strong>Part standards (part.html):</strong> build standards and a saved quality checklist for the selected
+          part.</li>
+        <li><strong>Feedback (contact.html):</strong> a form for reporting an unclear step or a quality problem. It
+          sends the answers to a separate confirmation page (thanks.html) that displays them.</li>
+        <li><strong>Attributions (references.html):</strong> sources for fonts, icons, and content, linked from every
+          footer.</li>
+      </ul>
+
+      <h3>Data and features</h3>
+      <ul>
+        <li><strong>Data source:</strong> a local file, <code>data/parts.json</code>, fetched with the Fetch API inside
+          a <code>try...catch</code> block.</li>
+        <li><strong>Each part shows at least four values:</strong> name, category, summary, and sheet gauge.</li>
+        <li><strong>Local storage:</strong> recently viewed parts and saved checklist progress.</li>
+        <li><strong>Modal dialog:</strong> a quick view of a part's standards, built with the <code>dialog</code>
+          element.</li>
+        <li><strong>Code structure:</strong> ES modules, array methods for searching and filtering, and template
+          literals for the cards.</li>
+      </ul>
+    </section>
+
+    <section id="scenarios">
+      <h2>Scenarios</h2>
+      <p>Questions a visitor from my team might ask, which the site content has to answer:</p>
+      <ul>
+        <li>I am about to build a part. What standards does it have to meet?</li>
+        <li>How do I find one specific part without scrolling through everything?</li>
+        <li>What quality requirements will my finished part be checked against?</li>
+        <li>I am new to the team. Where do I start learning how we build parts?</li>
+      </ul>
+    </section>
+
+    <section id="colors">
+      <h2>Color scheme</h2>
+      <p>The colors are chosen to match the look of jmmech.com and carry over to the final site. This document uses only
+        these colors.</p>
+      <div class="table-wrap">
+        <table>
+          <caption>Site colors and where they are used</caption>
+          <thead>
+            <tr>
+              <th scope="col">Sample</th>
+              <th scope="col">Name</th>
+              <th scope="col">Hex</th>
+              <th scope="col">Used for</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span class="swatch swatch-navy"></span></td>
+              <td>Navy</td>
+              <td>#0D2B45</td>
+              <td>Header, footer, headings, hero background</td>
+            </tr>
+            <tr>
+              <td><span class="swatch swatch-blue"></span></td>
+              <td>Blue</td>
+              <td>#1565A8</td>
+              <td>Links, buttons, section borders</td>
+            </tr>
+            <tr>
+              <td><span class="swatch swatch-amber"></span></td>
+              <td>Amber</td>
+              <td>#F5A623</td>
+              <td>Accents, tags, highlights, active nav state, focus outline</td>
+            </tr>
+            <tr>
+              <td><span class="swatch swatch-light"></span></td>
+              <td>Light gray</td>
+              <td>#F3F6F9</td>
+              <td>Page and card backgrounds</td>
+            </tr>
+            <tr>
+              <td><span class="swatch swatch-text"></span></td>
+              <td>Charcoal</td>
+              <td>#1B1F23</td>
+              <td>Paragraph text</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Amber is used only for accents and on dark backgrounds, never as text on a light background, to keep color
+        contrast high.</p>
+    </section>
+
+    <section id="typography">
+      <h2>Typography</h2>
+      <p>Two fonts from Google Fonts, each with an Arial fallback.</p>
+      <div class="table-wrap">
+        <table>
+          <caption>Fonts and where they are used</caption>
+          <thead>
+            <tr>
+              <th scope="col">Font</th>
+              <th scope="col">Weights</th>
+              <th scope="col">Used for</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="font-heading">Montserrat</td>
+              <td>600, 700</td>
+              <td>Headings, navigation, buttons, form labels, site name</td>
+            </tr>
+            <tr>
+              <td class="font-body">Open Sans</td>
+              <td>400, 600</td>
+              <td>Body text, part summaries, checklists, tags</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="sample">
+        <p class="font-heading sample-heading">Rectangular Duct Section</p>
+        <p class="font-body">Straight sections built from flat sheet with a locked seam and sealed corners.</p>
+      </div>
+    </section>
+
+    <section id="wireframe">
+      <h2>Wireframe</h2>
+      <p>Black and white sketches of the home page, one for a small screen and one for a large screen.</p>
+      <div class="wireframes">
+        <figure>
+          <div class="sketch-slot">
+            <p>Add the small screen sketch here: <code>images/wireframe-home-small.svg</code></p>
+          </div>
+          <figcaption>Small screen (portrait)</figcaption>
+        </figure>
+        <figure>
+          <div class="sketch-slot">
+            <p>Add the large screen sketch here: <code>images/wireframe-home-large.svg</code></p>
+          </div>
+          <figcaption>Large screen (desktop or tablet)</figcaption>
+        </figure>
+      </div>
+      <h3>Layout notes for the sketches</h3>
+      <ul>
+        <li><strong>Small screen:</strong> logo and site name with a hamburger button on one row, then the hero heading
+          and short intro, a recently viewed list, the search box and category menu stacked, and part cards in a single
+          column. Footer links at the bottom.</li>
+        <li><strong>Large screen:</strong> logo and site name on the left with the navigation links in a row on the
+          right, the hero across the full width, the search box and category menu side by side, and part cards in a grid
+          of three or more columns.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>2026 JM Part Standards Hub | WDD 231 individual project site plan</p>
+  </footer>
+</body>
+
+</html>
