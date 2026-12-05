@@ -367,6 +367,83 @@ dialog button {
 
 .summary-list li:last-child { border-bottom: none; }
 
+/* ---------- Discover page ---------- */
+.visit-message {
+  background: var(--teal-tint, #d7efe9);
+  border-left: 4px solid var(--redrock);
+  padding: 0.75rem 1rem;
+  margin-bottom: 1.25rem;
+  font-weight: 600;
+}
+
+.discover-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: 1fr;
+  grid-template-areas:
+    "area1"
+    "area2"
+    "area3"
+    "area4"
+    "area5"
+    "area6"
+    "area7"
+    "area8";
+}
+
+.place-card {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 1rem;
+  overflow: hidden;
+}
+
+.place-card figure {
+  margin: 0 0 0.75rem;
+}
+
+.place-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.place-card h2 {
+  font-size: 1.15rem;
+  margin: 0 0 0.5rem;
+}
+
+.place-card address {
+  font-style: normal;
+  font-size: 0.9rem;
+  color: #555;
+  margin-bottom: 0.5rem;
+}
+
+.place-card button {
+  margin-top: 0.5rem;
+  padding: 0.5rem 1rem;
+  background: var(--redrock);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+/* Hover effect only on larger screens */
+@media (min-width: 700px) {
+  .place-card img {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  .place-card img:hover {
+    transform: scale(1.04);
+    box-shadow: 0 6px 16px rgba(0,0,0,0.18);
+  }
+}
+
 /* ---------- Footer ---------- */
 footer {
   padding: 1.5rem 1rem;

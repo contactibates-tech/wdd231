@@ -4,7 +4,7 @@
     "address": "351 W University Blvd, Cedar City, UT 84720",
     "phone": "(435) 586-7700",
     "website": "https://www.suu.edu",
-    "image": "suu.svg",
+    "image": "suu.webp",
     "membership": 3,
     "category": "Education"
   },
@@ -13,7 +13,7 @@
     "address": "1303 N Main St, Cedar City, UT 84721",
     "phone": "(435) 868-5000",
     "website": "https://intermountainhealthcare.org",
-    "image": "hospital.svg",
+    "image": "hospital.webp",
     "membership": 3,
     "category": "Healthcare"
   },
@@ -22,7 +22,7 @@
     "address": "55 N Main St, Cedar City, UT 84720",
     "phone": "(435) 586-7681",
     "website": "https://www.statebankofsouthernutah.com",
-    "image": "bank.svg",
+    "image": "bank.webp",
     "membership": 2,
     "category": "Finance"
   },
@@ -31,7 +31,7 @@
     "address": "124 N Main St, Cedar City, UT 84720",
     "phone": "(435) 586-3900",
     "website": "https://www.pizzafactory.com",
-    "image": "pizza.svg",
+    "image": "pizza.webp",
     "membership": 1,
     "category": "Restaurant"
   },
@@ -40,7 +40,7 @@
     "address": "940 S Main St, Cedar City, UT 84720",
     "phone": "(435) 586-9966",
     "website": "https://www.bestwestern.com",
-    "image": "hotel.svg",
+    "image": "hotel.webp",
     "membership": 2,
     "category": "Lodging"
   },
@@ -49,7 +49,7 @@
     "address": "581 N Main St, Cedar City, UT 84721",
     "phone": "(435) 586-5124",
     "website": "https://www.visitcedarcity.com",
-    "image": "tourism.svg",
+    "image": "tourism.webp",
     "membership": 3,
     "category": "Tourism"
   },
@@ -67,7 +67,7 @@
     "address": "150 N Main St, Cedar City, UT 84720",
     "phone": "(435) 586-8800",
     "website": "https://www.americafirst.com",
-    "image": "credit.svg",
+    "image": "credit.webp",
     "membership": 2,
     "category": "Finance"
   }
