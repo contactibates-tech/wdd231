@@ -13,7 +13,7 @@ function readStorage(key, fallback) {
 function writeStorage(key, value) {
   localStorage.setItem(key, JSON.stringify(value));
 }
-
+0
 async function loadParts() {
   try {
     const response = await fetch("data/parts.json");
