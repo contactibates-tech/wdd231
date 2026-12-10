@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Build standards and quality checklist for a selected specialty part at JM Mechanical.">
+  <meta name="author" content="Isaac Bates">
+  <meta property="og:title" content="Part Standards | JM Part Standards Hub">
+  <meta property="og:description" content="Detailed build standards and quality checklist for JM Mechanical parts.">
+  <meta property="og:image" content="images/logo.jpg">
+  <meta property="og:type" content="website">
+  <title>JM Part Standards Hub | Part Standards</title>
+  <link rel="icon" href="images/logo.jpg" type="image/jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body data-page="part">
+  <header>
+    <a class="brand" href="index.html"><img src="images/logo.jpg" alt="JM Mechanical logo" width="56" height="56"><span>JM Part Standards Hub</span></a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="main-nav">☰</button>
+    <nav id="main-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#parts">Parts</a></li>
+        <li><a href="contact.html">Feedback</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <h1 id="part-name">Part standards</h1>
+    <p id="part-summary"></p>
+    <p><strong id="part-gauge"></strong></p>
+    <p id="part-category"></p>
+    <section>
+      <h2>Build standards</h2>
+      <ol id="standards"></ol>
+    </section>
+    <section>
+      <h2>Quality checklist</h2>
+      <p id="progress"></p>
+      <ul id="checklist" class="checklist"></ul>
+      <button type="button" id="reset">Reset checklist</button>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2026 JM Part Standards Hub | <a href="references.html">References</a> | <a href="https://www.youtube.com/" target="_blank" rel="noopener">Project video</a></p>
+  </footer>
+  <script type="module" src="scripts/main.js"></script>
+</body>
+</html>

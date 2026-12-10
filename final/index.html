@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="JM Part Standards Hub helps the specialty team build HVAC and mechanical parts correctly the first time with clear standards and quality checklists.">
+  <meta name="author" content="Isaac Bates">
+  <meta property="og:title" content="JM Part Standards Hub">
+  <meta property="og:description" content="Build standards and quality requirements for JM Mechanical specialty parts.">
+  <meta property="og:image" content="images/logo.jpg">
+  <meta property="og:type" content="website">
+  <title>JM Part Standards Hub | Home</title>
+  <link rel="icon" href="images/logo.jpg" type="image/jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body data-page="home">
+  <header>
+    <a class="brand" href="index.html"><img src="images/logo.jpg" alt="JM Mechanical logo" width="56" height="56"><span>JM Part Standards Hub</span></a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="main-nav">☰</button>
+    <nav id="main-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="index.html#parts">Parts</a></li>
+        <li><a href="contact.html">Feedback</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <h1>Build it right the first time</h1>
+      <p>Choose a part to see how we build it and what quality inspectors will check. Search, filter, and review standards for every specialty part.</p>
+    </section>
+    <section id="recent" hidden>
+      <h2>Recently viewed</h2>
+      <ul id="recent-list" class="inline-list"></ul>
+    </section>
+    <section id="parts">
+      <h2>Find a part</h2>
+      <form class="filters" role="search" onsubmit="return false">
+        <div>
+          <label for="search">Search parts</label>
+          <input type="search" id="search" name="search" placeholder="Try elbow, duct, or gauge">
+        </div>
+        <div>
+          <label for="category">Category</label>
+          <select id="category" name="category"></select>
+        </div>
+      </form>
+      <p id="status" role="status"></p>
+      <ul id="part-list" class="grid"></ul>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2026 JM Part Standards Hub | <a href="references.html">References</a> | <a href="https://www.youtube.com/" target="_blank" rel="noopener">Project video</a></p>
+  </footer>
+
+  <dialog id="quick-dialog" aria-labelledby="dialog-title">
+    <button class="dialog-close" aria-label="Close">&times;</button>
+    <h2 id="dialog-title"></h2>
+    <p id="dialog-summary"></p>
+    <p><strong id="dialog-gauge"></strong></p>
+    <p id="dialog-category"></p>
+    <h3>Key standards</h3>
+    <ol id="dialog-standards"></ol>
+    <p><a href="#" id="dialog-full-link">Open full standards page</a></p>
+  </dialog>
+
+  <script type="module" src="scripts/main.js"></script>
+</body>
+</html>

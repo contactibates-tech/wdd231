@@ -1,0 +1,232 @@
+[
+  {
+    "id": "rect-duct",
+    "name": "Rectangular Duct Section",
+    "category": "Ductwork",
+    "summary": "Straight sections built from flat sheet with a locked seam and sealed corners.",
+    "gauge": "26 ga",
+    "standards": [
+      "Cut blanks to the drawing dimensions within 1/16 inch.",
+      "Form the Pittsburgh lock seam along the long edge and hammer it fully closed.",
+      "Install the specified transverse connector on both ends.",
+      "Seal every seam and corner with approved duct sealant.",
+      "Write the job number and size on the section before staging."
+    ],
+    "checks": ["Length and cross-section match the drawing", "Seam is fully locked with no gaps", "All corners are sealed", "Label is attached"]
+  },
+  {
+    "id": "transition",
+    "name": "Transition (Reducer)",
+    "category": "Fittings",
+    "summary": "A fitting that changes duct size while keeping airflow smooth.",
+    "gauge": "26 ga",
+    "standards": [
+      "Use the layout on the drawing for both end sizes and the offset.",
+      "Keep the taper angle within the limit shown on the drawing.",
+      "Match the connector type to the neighboring sections.",
+      "Seal all seams from the inside where reachable.",
+      "Mark the airflow direction on the outside."
+    ],
+    "checks": ["Both end sizes match the drawing", "Taper angle is within the limit", "Seams are sealed", "Airflow arrow is marked"]
+  },
+  {
+    "id": "elbow",
+    "name": "Radius Elbow",
+    "category": "Fittings",
+    "summary": "A turning fitting that changes direction with a smooth curve.",
+    "gauge": "26 ga",
+    "standards": [
+      "Build to the centerline radius on the drawing.",
+      "Make the throat and heel gores from the same pattern so they fit together.",
+      "Install turning vanes if the drawing calls for a square elbow.",
+      "Seal all gore seams and connector corners.",
+      "Check that the finished angle matches the drawing."
+    ],
+    "checks": ["Radius and angle match the drawing", "Gores are aligned with no gaps", "Vanes are installed if required", "Seams are sealed"]
+  },
+  {
+    "id": "plenum",
+    "name": "Equipment Plenum",
+    "category": "Equipment",
+    "summary": "A large box that connects equipment to the duct system.",
+    "gauge": "22 ga",
+    "standards": [
+      "Use the sheet gauge listed on the drawing.",
+      "Reinforce large panels exactly as the drawing shows.",
+      "Cut collar and access openings within 1/8 inch of the drawing location.",
+      "Attach insulation fully and keep edges sealed.",
+      "Confirm the equipment connection flange fits the unit."
+    ],
+    "checks": ["Gauge and dimensions match the drawing", "Reinforcement is installed", "Openings are in the right place", "Insulation is secure"]
+  },
+  {
+    "id": "hanger",
+    "name": "Hanger Strap Assembly",
+    "category": "Supports",
+    "summary": "Strap supports that hold ductwork to the building structure.",
+    "gauge": "22 ga",
+    "standards": [
+      "Use strap in the width and gauge listed on the drawing.",
+      "Wrap the strap under the duct and fasten each side with at least two screws.",
+      "Space hangers at the interval shown on the drawing.",
+      "Attach the upper end to the structure with the approved fastener.",
+      "Keep screw heads from touching insulation."
+    ],
+    "checks": ["Strap size matches the drawing", "Two screws on each side", "Spacing matches the drawing", "Upper fastener is approved type"]
+  },
+  {
+    "id": "round-duct",
+    "name": "Round Spiral Duct",
+    "category": "Ductwork",
+    "summary": "Spiral-wound round duct for efficient airflow in long runs.",
+    "gauge": "28 ga",
+    "standards": [
+      "Confirm diameter and length match the shop drawing.",
+      "Check spiral seams for continuous lock and no openings.",
+      "Install fittings with the specified connector system.",
+      "Support at intervals listed on the drawing.",
+      "Label size and job number clearly."
+    ],
+    "checks": ["Diameter is within tolerance", "Spiral seams are fully locked", "Supports are correctly spaced", "Label is present"]
+  },
+  {
+    "id": "boot",
+    "name": "Register Boot",
+    "category": "Fittings",
+    "summary": "Transition from duct to a ceiling or floor register.",
+    "gauge": "26 ga",
+    "standards": [
+      "Match the collar size to the duct and the outlet to the register.",
+      "Keep the depth within the ceiling or floor space shown.",
+      "Seal the collar to the duct.",
+      "Align the outlet square to the room layout."
+    ],
+    "checks": ["Collar and outlet sizes match", "Depth fits the space", "Seams are sealed", "Outlet is square"]
+  },
+  {
+    "id": "damper",
+    "name": "Volume Damper",
+    "category": "Accessories",
+    "summary": "Adjustable damper for balancing airflow in a duct run.",
+    "gauge": "24 ga",
+    "standards": [
+      "Install the damper blade parallel to the airflow when open.",
+      "Ensure the handle is accessible from the access side.",
+      "Seal around the damper frame.",
+      "Mark the open and closed positions."
+    ],
+    "checks": ["Blade moves freely", "Handle is accessible", "Frame is sealed", "Positions are marked"]
+  },
+  {
+    "id": "flex",
+    "name": "Flexible Duct Connector",
+    "category": "Ductwork",
+    "summary": "Short flexible section that isolates vibration from equipment.",
+    "gauge": "N/A",
+    "standards": [
+      "Use the length specified to avoid kinks.",
+      "Support so the flex does not sag.",
+      "Secure both ends with the approved bands or clamps.",
+      "Do not compress more than the manufacturer allows."
+    ],
+    "checks": ["Length is correct", "No sharp bends", "Both ends are secure", "No excessive compression"]
+  },
+  {
+    "id": "offset",
+    "name": "Offset Fitting",
+    "category": "Fittings",
+    "summary": "Fitting that shifts the duct centerline to clear an obstruction.",
+    "gauge": "26 ga",
+    "standards": [
+      "Follow the offset distance and length on the drawing.",
+      "Keep both ends square and parallel.",
+      "Seal all seams.",
+      "Maintain the cross-section area."
+    ],
+    "checks": ["Offset distance matches", "Ends are square", "Seams are sealed", "Area is maintained"]
+  },
+  {
+    "id": "access-door",
+    "name": "Access Door",
+    "category": "Accessories",
+    "summary": "Hinged or removable panel for inspection and cleaning.",
+    "gauge": "22 ga",
+    "standards": [
+      "Size the opening per the drawing.",
+      "Install the gasket so it seals when closed.",
+      "Confirm the latch holds the door tight.",
+      "Label the door with its purpose."
+    ],
+    "checks": ["Opening size is correct", "Gasket seals", "Latch holds", "Label is present"]
+  },
+  {
+    "id": "silencer",
+    "name": "Sound Attenuator",
+    "category": "Equipment",
+    "summary": "Lined section that reduces noise from fans or equipment.",
+    "gauge": "24 ga",
+    "standards": [
+      "Orient the airflow direction as marked.",
+      "Match the face size to the connecting duct.",
+      "Support independently if required by weight.",
+      "Seal connections."
+    ],
+    "checks": ["Airflow direction is correct", "Face size matches", "Supports are installed if needed", "Connections are sealed"]
+  },
+  {
+    "id": "vav",
+    "name": "VAV Box Connection",
+    "category": "Equipment",
+    "summary": "Transition and support for a variable air volume terminal unit.",
+    "gauge": "26 ga",
+    "standards": [
+      "Confirm the unit inlet size matches the duct.",
+      "Provide the clearances shown on the drawing.",
+      "Install the control tubing and wiring access.",
+      "Seal the inlet connection."
+    ],
+    "checks": ["Inlet size matches", "Clearances are maintained", "Access is provided", "Connection is sealed"]
+  },
+  {
+    "id": "liner",
+    "name": "Internal Liner",
+    "category": "Accessories",
+    "summary": "Acoustic or thermal liner applied inside duct or plenum.",
+    "gauge": "N/A",
+    "standards": [
+      "Use the thickness and facing specified.",
+      "Secure with pins at the required spacing.",
+      "Seal all edges and joints.",
+      "Do not obstruct airflow more than allowed."
+    ],
+    "checks": ["Thickness is correct", "Pins are spaced properly", "Edges are sealed", "Airflow is not blocked"]
+  },
+  {
+    "id": "end-cap",
+    "name": "End Cap",
+    "category": "Fittings",
+    "summary": "Closure for the end of a duct run.",
+    "gauge": "26 ga",
+    "standards": [
+      "Match the duct size exactly.",
+      "Seal the entire perimeter.",
+      "Reinforce if the size requires it.",
+      "Label if it is temporary."
+    ],
+    "checks": ["Size matches the duct", "Perimeter is sealed", "Reinforcement is present if required", "Label is present if temporary"]
+  },
+  {
+    "id": "tap",
+    "name": "Branch Tap",
+    "category": "Fittings",
+    "summary": "Takeoff fitting that starts a branch from a main duct.",
+    "gauge": "26 ga",
+    "standards": [
+      "Cut the opening in the main to the specified size and location.",
+      "Secure the tap with the approved fasteners.",
+      "Seal the joint completely.",
+      "Confirm the branch direction."
+    ],
+    "checks": ["Opening location and size are correct", "Fasteners are secure", "Joint is sealed", "Direction matches the drawing"]
+  }
+]
