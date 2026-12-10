@@ -1,0 +1,13 @@
+export const KEYS = { recent: "jm-recent", checks: "jm-checks" };
+
+export function readStorage(key, fallback) {
+  try {
+    return JSON.parse(localStorage.getItem(key)) ?? fallback;
+  } catch {
+    return fallback;
+  }
+}
+
+export function writeStorage(key, value) {
+  localStorage.setItem(key, JSON.stringify(value));
+}

@@ -10,7 +10,7 @@
   <meta property="og:image" content="https://contactibates-tech.github.io/wdd231/final/images/logo.jpg">
   <meta property="og:url" content="https://contactibates-tech.github.io/wdd231/final/thanks.html">
   <meta property="og:type" content="website">
-  <title>JM Mechanical Part Standards Hub | Feedback received</title>
+  <title>JM Part Standards Hub | Feedback received</title>
   <link rel="icon" href="images/logo.jpg" type="image/jpeg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -39,30 +39,6 @@
   <footer>
     <p>&copy; 2026 JM Part Standards Hub | <a href="references.html">References</a> | <a href="https://www.youtube.com/" target="_blank" rel="noopener">Project video</a></p>
   </footer>
-  <script>
-    const params = new URLSearchParams(location.search);
-    const dl = document.querySelector("#submitted");
-    const fields = [
-      ["name", "Name"],
-      ["email", "Email"],
-      ["part", "Part"],
-      ["priority", "Priority"],
-      ["notes", "Note"]
-    ];
-    fields.forEach(([key, label]) => {
-      const value = params.get(key);
-      if (value) {
-        const dt = document.createElement("dt");
-        dt.textContent = label;
-        const dd = document.createElement("dd");
-        dd.textContent = value;
-        dl.append(dt, dd);
-      }
-    });
-    if (!params.toString()) {
-      dl.innerHTML = "<p>No data was submitted. Please use the form.</p>";
-    }
-  </script>
   <script type="module" src="scripts/main.js"></script>
 </body>
 </html>

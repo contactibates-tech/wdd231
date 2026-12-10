@@ -1,19 +1,6 @@
-const KEYS = { recent: "jm-recent", checks: "jm-checks" };
+import { KEYS, readStorage, writeStorage } from "./storage.js";
 
 let parts = [];
-
-function readStorage(key, fallback) {
-  try {
-    return JSON.parse(localStorage.getItem(key)) ?? fallback;
-  } catch {
-    return fallback;
-  }
-}
-
-function writeStorage(key, value) {
-  localStorage.setItem(key, JSON.stringify(value));
-}
-0
 async function loadParts() {
   try {
     const response = await fetch("data/parts.json");
@@ -192,13 +179,40 @@ function setupNav() {
   });
 }
 
-async function init() {
+function setupThanks() {
+  const params = new URLSearchParams(location.search);
+  const dl = document.querySelector("#submitted");
+  if (!dl) return;
+  const fields = [
+    ["name", "Name"],
+    ["email", "Email"],
+    ["part", "Part"],
+    ["priority", "Priority"],
+    ["notes", "Note"]
+  ];
+  fields.forEach(([key, label]) => {
+    const value = params.get(key);
+    if (value) {
+      const dt = document.createElement("dt");
+      dt.textContent = label;
+      const dd = document.createElement("dd");
+      dd.textContent = value;
+      dl.append(dt, dd);
+    }
+  });
+  if (!params.toString()) {
+    dl.innerHTML = "<p>No data was submitted. Please use the form.</p>";
+  }
+}
+
+export async function init() {
   setupNav();
   await loadParts();
   const page = document.body.dataset.page;
   if (page === "home") setupHome();
   if (page === "part") setupPart();
   if (page === "feedback") setupFeedback();
+  if (page === "thanks") setupThanks();
 }
 
 init();
