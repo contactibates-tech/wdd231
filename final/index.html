@@ -10,7 +10,7 @@
   <meta property="og:image" content="https://contactibates-tech.github.io/wdd231/final/images/logo.jpg">
   <meta property="og:url" content="https://contactibates-tech.github.io/wdd231/final/index.html">
   <meta property="og:type" content="website">
-  <title>JM Part Standards Hub | Home</title>
+  <title>JM Mechanical Part Standards Hub | Home</title>
   <link rel="icon" href="images/logo.jpg" type="image/jpeg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -41,7 +41,7 @@
     </section>
     <section id="parts">
       <h2>Find a part</h2>
-      <form class="filters" role="search" onsubmit="return false">
+      <form class="filters" role="search" >
         <div>
           <label for="search">Search parts</label>
           <input type="search" id="search" name="search" placeholder="Try elbow, duct, or gauge">
@@ -54,11 +54,6 @@
       <p id="status" role="status"></p>
       <ul id="part-list" class="grid"></ul>
     </section>
-  </main>
-  <footer>
-    <p>&copy; 2026 JM Part Standards Hub | <a href="references.html">References</a> | <a href="https://www.youtube.com/" target="_blank" rel="noopener">Project video</a></p>
-  </footer>
-
   <dialog id="quick-dialog" aria-labelledby="dialog-title">
     <button class="dialog-close" aria-label="Close">&times;</button>
     <h2 id="dialog-title"></h2>
@@ -69,7 +64,10 @@
     <ol id="dialog-standards"></ol>
     <p><a href="#" id="dialog-full-link">Open full standards page</a></p>
   </dialog>
-
+  </main>
+  <footer>
+    <p>&copy; 2026 JM Part Standards Hub | <a href="references.html">References</a> | <a href="https://www.youtube.com/" target="_blank" rel="noopener">Project video</a></p>
+  </footer>
   <script type="module" src="scripts/main.js"></script>
 </body>
 </html>

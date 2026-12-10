@@ -18,7 +18,7 @@ async function loadParts() {
 function partCard(part) {
   const img = `images/${part.id}.svg`;
   return `<li class="card">
-    <img src="${img}" alt="" width="96" height="96" loading="lazy" onerror="this.style.display='none'">
+    <img src="${img}" alt="" width="96" height="96" loading="lazy">
     <h3>${part.name}</h3>
     <p>${part.summary}</p>
     <span class="tag">${part.category}</span>
@@ -27,6 +27,15 @@ function partCard(part) {
       <button type="button" class="quick-view" data-id="${part.id}">Quick view</button>
     </div>
   </li>`;
+}
+
+
+function attachImageHandlers(container) {
+  container?.querySelectorAll("img").forEach((img) => {
+    img.addEventListener("error", () => {
+      img.style.display = "none";
+    });
+  });
 }
 
 function showParts() {
@@ -38,7 +47,10 @@ function showParts() {
     return inCategory && inSearch;
   });
   const list = document.querySelector("#part-list");
-  if (list) list.innerHTML = matches.map(partCard).join("");
+  if (list) {
+    list.innerHTML = matches.map(partCard).join("");
+    attachImageHandlers(list);
+  }
   const status = document.querySelector("#status");
   if (status) {
     status.textContent = matches.length
@@ -207,6 +219,10 @@ function setupThanks() {
 
 export async function init() {
   setupNav();
+  const form = document.querySelector(".filters");
+  if (form) {
+    form.addEventListener("submit", (e) => e.preventDefault());
+  }
   await loadParts();
   const page = document.body.dataset.page;
   if (page === "home") setupHome();
