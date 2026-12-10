@@ -31,41 +31,60 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   outline-offset: 2px;
 }
 
-/* Header and navigation */
+/* Header and navigation – large format */
 header {
   display: flex;
-  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 0.5rem 1.5rem;
-  padding: 0.75rem 1rem;
+  gap: 1.5rem;
+  padding: 0.75rem 1.5rem;
   background-color: var(--navy);
   border-bottom: 4px solid var(--amber);
 }
 
-.brand { display: flex; align-items: center; gap: 0.75rem; color: var(--white); text-decoration: none; font-size: 1.1rem; }
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: var(--white);
+  text-decoration: none;
+  font-size: 1.4rem;
+}
 .brand img { width: 56px; height: 56px; }
 
-.nav-toggle {
-  display: none;
-  background: transparent;
-  border: 2px solid var(--amber);
+.nav-toggle { display: none; }
+
+nav ul {
+  display: flex;
+  gap: 1.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+nav a {
   color: var(--white);
-  padding: 0.4rem 0.6rem;
-  font-size: 1.4rem;
-  cursor: pointer;
+  text-decoration: none;
+  padding: 0.25rem 0;
+}
+nav a:hover, nav a[aria-current="page"] {
+  border-bottom: 3px solid var(--amber);
 }
 
-nav ul { display: flex; gap: 1.25rem; margin: 0; padding: 0; list-style: none; }
-nav a { color: var(--white); text-decoration: none; padding: 0.25rem 0; }
-nav a:hover, nav a[aria-current="page"] { border-bottom: 3px solid var(--amber); }
-
-footer { padding: 1rem; text-align: center; color: var(--white); background-color: var(--navy); }
+footer {
+  padding: 1rem;
+  text-align: center;
+  color: var(--white);
+  background-color: var(--navy);
+}
 footer p { margin: 0; }
 footer a { color: var(--amber); }
 
-/* Layout */
-main { max-width: 64rem; margin: 0 auto; padding: 1rem; }
+/* Layout – large format */
+main {
+  max-width: 64rem;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
 
 section {
   margin-bottom: 1.5rem;
@@ -74,8 +93,17 @@ section {
   border-left: 6px solid var(--blue);
 }
 
-.hero { padding: 2rem 1.25rem; color: var(--white); background-color: var(--navy); border-left-color: var(--amber); }
-.hero h1 { margin-top: 0; color: var(--white); font-size: 1.75rem; }
+.hero {
+  padding: 2rem 1.25rem;
+  color: var(--white);
+  background-color: var(--navy);
+  border-left-color: var(--amber);
+}
+.hero h1 {
+  margin-top: 0;
+  color: var(--white);
+  font-size: 2.5rem;
+}
 .hero p { max-width: 40rem; margin-bottom: 0; }
 
 /* Filters and cards */
@@ -91,26 +119,78 @@ input[type="text"], input[type="email"], input[type="search"], select, textarea 
   background-color: var(--white);
 }
 
-.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: 1rem; margin: 0; padding: 0; list-style: none; }
-.card { background-color: var(--light); border: 2px solid var(--navy); display: flex; flex-direction: column; }
-.card img { display: block; width: 96px; height: 96px; margin: 1rem auto 0.5rem; }
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.card {
+  background-color: var(--light);
+  border: 2px solid var(--navy);
+  display: flex;
+  flex-direction: column;
+}
+.card img {
+  display: block;
+  width: 96px;
+  height: 96px;
+  margin: 1rem auto 0.5rem;
+}
 .card h3 { margin: 0 0 0.25rem; padding: 0 1rem; }
 .card p { margin: 0 0 0.5rem; padding: 0 1rem; flex-grow: 1; }
 .card .tag { align-self: flex-start; margin: 0 1rem 0.5rem; }
 .card-actions { display: flex; gap: 0.5rem; padding: 0 1rem 1rem; }
-.card-actions a, .card-actions button { flex: 1; text-align: center; text-decoration: none; }
+.card-actions a, .card-actions button {
+  flex: 1;
+  text-align: center;
+  text-decoration: none;
+}
 
-.tag { display: inline-block; padding: 0.1rem 0.6rem; font-size: 0.875rem; font-weight: 600; background-color: var(--amber); color: var(--text); }
-.inline-list { display: flex; flex-wrap: wrap; gap: 1rem; margin: 0; padding: 0; list-style: none; }
+.tag {
+  display: inline-block;
+  padding: 0.1rem 0.6rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  background-color: var(--amber);
+  color: var(--text);
+}
+.inline-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
 
 /* Part page and form */
 ol li, .checklist li { margin-bottom: 0.5rem; }
 .checklist { padding: 0; list-style: none; }
-.checklist label, fieldset label { display: inline-flex; gap: 0.5rem; align-items: center; font-family: var(--font-body); font-weight: 400; color: var(--text); }
-input[type="checkbox"], input[type="radio"] { width: 1.25rem; height: 1.25rem; accent-color: var(--blue); }
+.checklist label, fieldset label {
+  display: inline-flex;
+  gap: 0.5rem;
+  align-items: center;
+  font-family: var(--font-body);
+  font-weight: 400;
+  color: var(--text);
+}
+input[type="checkbox"], input[type="radio"] {
+  width: 1.25rem;
+  height: 1.25rem;
+  accent-color: var(--blue);
+}
 
 form div, fieldset { margin-bottom: 1rem; }
-fieldset { display: flex; flex-wrap: wrap; gap: 1rem; border: 2px solid var(--navy); padding: 0.75rem; }
+fieldset {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  border: 2px solid var(--navy);
+  padding: 0.75rem;
+}
 
 button, .btn {
   padding: 0.7rem 1.25rem;
@@ -122,7 +202,10 @@ button, .btn {
   text-decoration: none;
   display: inline-block;
 }
-button:hover, .btn:hover { background-color: var(--navy); border-color: var(--navy); }
+button:hover, .btn:hover {
+  background-color: var(--navy);
+  border-color: var(--navy);
+}
 
 /* Dialog / modal */
 dialog {
@@ -135,27 +218,11 @@ dialog {
 }
 dialog::backdrop { background: rgba(13, 43, 69, 0.6); }
 dialog h2 { margin-top: 0; }
-.dialog-close { float: right; background: transparent; border: none; font-size: 1.5rem; cursor: pointer; color: var(--navy); }
-
-/* Responsive navigation */
-@media (max-width: 47.99rem) {
-  .nav-toggle { display: block; }
-  nav { width: 100%; }
-  nav ul {
-    display: none;
-    flex-direction: column;
-    gap: 0;
-    background: var(--navy);
-    border-top: 2px solid var(--amber);
-    margin-top: 0.5rem;
-  }
-  nav ul.open { display: flex; }
-  nav a { display: block; padding: 0.75rem 1rem; }
-  nav a:hover, nav a[aria-current="page"] { background: rgba(245, 166, 35, 0.15); border-bottom: none; }
-}
-
-@media (min-width: 48rem) {
-  main { padding: 1.5rem; }
-  .hero h1 { font-size: 2.5rem; }
-  .brand { font-size: 1.4rem; }
+.dialog-close {
+  float: right;
+  background: transparent;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: var(--navy);
 }
